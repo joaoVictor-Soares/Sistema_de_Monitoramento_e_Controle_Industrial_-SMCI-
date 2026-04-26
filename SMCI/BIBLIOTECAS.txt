@@ -1,0 +1,4 @@
+BIBLIOTECAS NECESSÁRIAS PARA RODAR A APLICAÇÃO
+
+- npx expo install react-native-safe-area-context
+- npm install prop-types
